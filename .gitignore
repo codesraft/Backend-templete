@@ -1,0 +1,13 @@
+node_modules
+.env
+.env.*
+!.env.example
+dist
+
+/src/generated
+
+# Lock Files
+pnpm-lock.yaml
+yarn.lock
+pnpm-workspace.yaml
+.vscode

@@ -1,0 +1,56 @@
+{
+    "name": "backend-template",
+    "version": "1.0.0",
+    "description": "",
+    "main": "index.js",
+    "scripts": {
+        "postinstall": "prisma generate",
+        "dev": "tsx watch src/server.ts",
+        "build": "tsc",
+        "start": "node dist/src/server.js",
+        "db:migrate": "prisma migrate dev",
+        "db:deploy": "prisma migrate deploy",
+        "format:check": "biome format ./src",
+        "format": "biome format --write ./src",
+        "lint:check": "biome lint ./src",
+        "lint:fix": "biome check --write ./src",
+        "check": "biome check ./src",
+        "check:fix": "biome check --write ./src"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "type": "module",
+    "dependencies": {
+        "@prisma/adapter-pg": "^7.9.1",
+        "@prisma/client": "^7.9.1",
+        "bcryptjs": "^3.0.3",
+        "cloudinary": "^2.10.0",
+        "cookie-parser": "^1.4.7",
+        "cors": "^2.8.6",
+        "dotenv": "^17.4.2",
+        "express": "^5.2.1",
+        "helmet": "^9.0.0",
+        "http-status": "^2.1.0",
+        "jsonwebtoken": "^9.0.3",
+        "multer": "^2.2.0",
+        "pg": "^8.22.0",
+        "zod": "^4.4.3"
+    },
+    "devDependencies": {
+        "@biomejs/biome": "2.5.7",
+        "@types/cookie-parser": "^1.4.10",
+        "@types/cors": "^2.8.19",
+        "@types/express": "^5.0.6",
+        "@types/jsonwebtoken": "^9.0.10",
+        "@types/multer": "^2.2.0",
+        "@types/node": "^26.1.2",
+        "@types/pg": "^8.20.0",
+        "prisma": "^7.9.1",
+        "tsx": "^4.23.1",
+        "typescript": "^7.0.2"
+    },
+    "engines": {
+        "node": ">=22"
+    }
+}
